@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite this public proof using the versioned report below."
+title: 'Counting three-column arrays with a proper face-palette coloring'
+authors:
+  - family-names: "Chain.Ren"
+version: "1.0.0"
+date-released: '2026-11-27'
+license: MIT
+url: https://github.com/Asakitan/oeis-a236158/releases/tag/proof-v1.0.0
+repository-code: https://github.com/Asakitan/oeis-a236158
+preferred-citation:
+  type: report
+  title: 'Counting three-column arrays with a proper face-palette coloring'
+  authors:
+    - family-names: "Chain.Ren"
+  version: "1.0.0"
+  year: 2026
+  url: https://github.com/Asakitan/oeis-a236158/blob/proof-v1.0.0/PROOF.md
